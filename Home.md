@@ -1,5 +1,3 @@
-SkyInstaller
-============
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/chyyran/skyinstaller?label=download&color=brightgreen)](https://github.com/chyyran/skyinstaller/releases/latest)
 [![license](https://img.shields.io/github/license/chyyran/skyinstaller)](https://github.com/chyyran/skyinstaller/blob/master/LICENSE.md)
 
