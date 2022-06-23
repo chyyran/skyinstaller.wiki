@@ -1,4 +1,4 @@
-Advanced options can be configured by adding files to the working directory. These options are 
+Advanced options can be configured by adding files to the working directory. These options are not intended for the majority of usecases.
 
 * If `nosteam.txt` is present in the working directory, Steam integration will be disabled
 * If `manifest.json` is present in the working directory and is a valid manifest, it will be preferred over fetching from this GitHub.
