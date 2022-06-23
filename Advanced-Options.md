@@ -1,6 +1,6 @@
 Advanced options can be configured by adding files to the working directory. These options are not intended for the majority of usecases.
 
-* If `nosteam.txt` is present in the working directory, Steam integration will be disabled
+* If `nosteam.txt` is present in the working directory, Steam integration will be disabled.
 * If `manifest.json` is present in the working directory and is a valid manifest, it will be preferred over fetching from this GitHub.
 * If `voicedl.txt` is present in the working directory and contains a valid value, a download method for voice files can be forced.
   * `direct` forces usage of direct downloads. This is the default behaviour and is usually the fastest as it downloads from an S3 bucket.
